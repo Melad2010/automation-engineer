@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="color-scheme" content="light">
+  <title>Brightwater Home Health | Compliance workspace</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="data.js"></script>
+  <script defer src="rules.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <aside class="sidebar" aria-label="Workspace">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none"><path d="M6 16.5 16 7l10 9.5M9 15v11h14V15M12 20h2l2-4 2 7 1.5-3H22" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+      <div><strong>Brightwater</strong><span>HOME HEALTH</span></div>
+    </div>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Modules <span aria-hidden="true">⌄</span></button>
+    <nav id="navigation" aria-label="Modules"></nav>
+    <div class="sidebar-footer"><span class="sidebar-dot" aria-hidden="true"></span><div><strong>Offline demo</strong><p>Scripted browser rules and pattern matching. All records are synthetic.</p></div></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar"><span>Operations <span class="breadcrumb-divider" aria-hidden="true">/</span> <strong id="breadcrumb">Dashboard</strong></span><span class="snapshot"><span class="snapshot-dot" aria-hidden="true"></span> Nov 26, 2026 snapshot</span></header>
+    <main id="main" tabindex="-1"></main>
+    <footer class="footer"><span>Brightwater Home Health</span><span>Synthetic data · Human review required</span><span class="mobile-note">Offline demo · Scripted browser rules and pattern matching</span></footer>
+  </div>
+</body>
+</html>
