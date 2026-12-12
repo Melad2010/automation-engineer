@@ -13,6 +13,8 @@ SRC = HERE.parent / "blade-configurator" / "index.html"
 REPL = [
     ('<html lang="en">', '<html lang="ar" dir="rtl">'),
     ("<title>Blade Configurator Demo</title>", "<title>صمّم مضرب تنس الطاولة</title>"),
+    ('<meta name="description" content="A live 3D table tennis blade configurator: real-time materials, price and weight calculated from the model, and high-resolution product renders.">',
+     '<meta name="description" content="صمّم مضرب تنس الطاولة ثلاثي الأبعاد مباشرة في المتصفح: الخامات تتغير أمامك، والسعر والوزن محسوبان من النموذج، وصورة منتج بدقة عالية للكتالوج.">'),
     ('<h1>Blade Configurator</h1><p>Demo for a project brief. <span class="hint">Drag to rotate, scroll or pinch to zoom.</span></p>',
      '<h1>صمّم مضربك</h1><p>اختر الخشب والطبقات والمقبض والتشطيب، وشاهد المضرب يتغير أمامك. <span class="hint">اسحب للتدوير، واستخدم العجلة أو إصبعين للتكبير.</span></p>'),
     ('id="share" type="button">Copy link</button>', 'id="share" type="button">نسخ الرابط</button>'),
